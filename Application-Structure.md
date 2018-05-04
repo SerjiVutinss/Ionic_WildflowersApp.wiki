@@ -85,3 +85,5 @@ Clicking on any image in the ImageSlider will open the image in a new browser ta
 If Cordova is not available, I have handled this error by printing a simple message to the console:
       
       cordova_not_available
+
+Go To [Demonstration](https://github.com/SerjiVutinss/MobileAppProject_10023036/wiki/Demonstration)
