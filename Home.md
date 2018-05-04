@@ -39,3 +39,5 @@ In this section I will give an overview of each feature which was required to fu
 7. There must be a comment for each non-obvious line of code you add to the project.
     * Code is heavily commented across the application.
     * I have also tried to adhere to Typescript (and VSCode) commenting standards across the application, e.g. using @param and @return so method purpose will be obvious when the cursor is moved over them any where they are called in the application.
+
+Go to next page - [Introduction](https://github.com/SerjiVutinss/MobileAppProject_10023036/wiki/Introduction)
