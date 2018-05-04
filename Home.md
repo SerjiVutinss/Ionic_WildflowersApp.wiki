@@ -1,7 +1,7 @@
 Welcome to the MobileAppProject_10023036 wiki!
 
-Sections:
- * Introduction(This Page)
+Contents:
+ * Introduction (this page)
  * [Notable Features and Decisions](https://github.com/SerjiVutinss/MobileAppProject_10023036/wiki/Notable-Features)
  * [Application Structure](https://github.com/SerjiVutinss/MobileAppProject_10023036/wiki/Application-Structure)
  * [Underlying Firebase Data](https://github.com/SerjiVutinss/MobileAppProject_10023036/wiki/Underlying-Firebase-Data)
