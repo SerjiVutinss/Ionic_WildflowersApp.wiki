@@ -72,7 +72,7 @@ This page is navigated to when a user clicks on any item in either Card View or 
 
 ### ImageSlider
 
-I have used an image slider here, since some wildflowers have more than one related image.  The image slider has ablue bar at the top which indicates whether more images are available and they can be viewed by swiping left on the slider.
+I have used an image slider here, since some wildflowers have more than one related image.  The image slider has a blue bar at the top which indicates whether more images are available and they can be viewed by swiping left on the slider.
 
 Again, I have not spent a lot of time styling this element and some whitespace can be visible because of different image aspect ratios.
 
