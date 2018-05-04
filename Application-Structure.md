@@ -39,7 +39,7 @@ At the top of this page are three buttons, which are, from left to right - Sort,
 
 ### Layout 
 
-This page opens by default in the Card View which is a grid of items.  There is a gridWidth class variable in this component which determines how may columns are in each row of the grid (set to 3).  I have not spent a lot of time on styling this grid as I have focused more on how it looks in Ionic Lab, which displays only one Card per row due to size constraints.
+This page opens by default in the Card View which is a grid of items.  There is a gridWidth class variable in this component which determines how many columns are in each row of the grid (set to 3).  I have not spent a lot of time on styling this grid as I have focused more on how it looks in Ionic Lab, which displays only one Card per row due to size constraints.
   * List View can be toggled by clicking the right-most button at the top of the page.  This switches the view to a simple ion-list.
   * If a user is logged in to the application and have set the Default View Type as List View in the User Settings area, this page will open in List View.  The view type can still be toggled by using the button on the page, but the setting will not persist unless changed again in the User Settings.
 
