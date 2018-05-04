@@ -1,5 +1,11 @@
 Welcome to the MobileAppProject_10023036 wiki!
 
+Sections:
+ * Introduction(This Page)
+ * [Notable Features and Decisions](https://github.com/SerjiVutinss/MobileAppProject_10023036/wiki/Notable-Features)
+ * [Application Structure](https://github.com/SerjiVutinss/MobileAppProject_10023036/wiki/Application-Structure)
+ * [Underlying Firebase Data](https://github.com/SerjiVutinss/MobileAppProject_10023036/wiki/Underlying-Firebase-Data)
+
 # Wildflowers of Ireland (Ionic + Firebase)
 
 ## Introduction
