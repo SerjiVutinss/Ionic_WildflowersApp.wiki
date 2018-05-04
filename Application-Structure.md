@@ -8,6 +8,8 @@ The application consists of a number of components and multiple pages which can 
 
 This is treated as the starting point of the application and contains a menu which allows users to log in/log out of the application and open the user setting page.
 
+There is also a button which will lazy load the WildflowersPage.
+
 ## The LoginPage Component
 
 This component is navigated to when a user attempts to log in.
@@ -36,6 +38,12 @@ This page opens by default in the Card View which is a grid of items.  There is 
   * List View can be toggled by clicking the right-most button at the top of the page.  This switches the view to a simple ion-list.
   * If a user is logged in to the application and have set the Default View Type as List View in the User Settings area, this page will open in List View.  The view type can still be toggled by using the button on the page, but the setting will not persist unless changed again in the User Settings.
 
+### Infinite Scroll
+
+I have implemented the Ionic Infinite Scroll element on this page.  When this page loads in Card View, only 12 items will be displayed and 12 more will load once the user scrolls down to near the end of the list.
+
+This feature does not function exactly as intended since the images are slow to load.
+
 #### Card View - WildflowerCardPage
 
 Card View uses multiple instances of WildflowerCardPage components (technically not an Ionic Page) to display each wildflower and its default image.  Each instance is passed a Wildflower object in an attribute directive by using the Input() decorator.
@@ -48,11 +56,27 @@ This component uses the custom SummaryPipe to trim the text in each card and app
 
 This component also uses the custom ThumbnailPipe to display a thumbnail of the default image in the card.  I created this pipe because I did not want the full size images to load in the list due to both the performance and network impact it would incur.
 
-Since I have used Imgur to host the images, they offer a nice feature where a single character can be inserted into the image URL to return a thumbnail of the image, e.g. http://my-image-url.jpg would become http://my-image-urls.jpg for a small thumbnail or http://my-image-urlm.jpg for a medium thumbnail.
+Since I have used Imgur to host the images, they offer a nice feature where a single character can be inserted into the image URL to return a thumbnail of the image, e.g. http://i.imgur.com/5jrC17L.jpg would become http://i.imgur.com/5jrC17Ls.jpg for a small thumbnail or http://i.imgur.com/5jrC17Lm.jpg for a medium thumbnail.
 
 This pipe is applied to the defaultImage.link in the src attribute of the card image and passed the parameter 's' for a small thumbnail.
 I have also applied a hover style to WildflowerCardPage which is only noticeable in the standard browser view.
 
 ## WildFlowerDetailPage
 
-This page is navigated to when
+This page is navigated to when a user clicks on any item in either Card View or List View and it gives a full view of the selected item.  
+
+### ImageSlider
+
+I have used an image slider here, since some wildflowers have more than one related image.  The image slider has ablue bar at the top which indicates whether more images are available and they can be viewed by swiping left on the slider.
+
+Again, I have not spent a lot of time styling this element and some whitespace can be visible because of different image aspect ratios.
+
+#### BrowserTab - Ionic Native Component
+
+Clicking on any image in the ImageSlider will open the image in a new browser tab.  I have tested this functionality with success by running the application using the command:
+     
+      ionic cordova run browser
+
+If Cordova is not available, I have handled this error by printing a simple message to the console:
+      
+      cordova_not_available
