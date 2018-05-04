@@ -32,6 +32,11 @@ This is the main part of the application.  It displays data retrieved from Fireb
 
 Clicking on any item in either Card View or List View will open the WildflowerDetailPage for that item.
 
+At the top of this page are three buttons, which are, from left to right - Sort, Filter and Switch View.
+   * Sort - opens an ActionSheet which allows the user to sort the entire list of items in four different ways.
+   * Filter - opens a Popover with a text field and button which allows the user to filter the list of items based on a string value.  This functionality only filters the list by the Common Name attribute.
+   * Switch View - switches the page between Card View and List View.
+
 ### Layout 
 
 This page opens by default in the Card View which is a grid of items.  There is a gridWidth class variable in this component which determines how may columns are in each row of the grid (set to 3).  I have not spent a lot of time on styling this grid as I have focused more on how it looks in Ionic Lab, which displays only one Card per row due to size constraints.
