@@ -23,13 +23,11 @@ Notice that the email field has turned green indicating that a valid email addre
 
 ***
 
-![UserPage](https://i.imgur.com/CVPhxfN.png)
-
 **The User Settings Page** - This is the User Settings page for a logged in user.  It can be seen that all values are default values.  It should be noted that the only setting on this page that is actually used elsewhere in the application is the Default View Type setting.
 
-***
+![UserPage](https://i.imgur.com/CVPhxfN.png)
 
-![WildflowersPage_CardView](https://i.imgur.com/ldPXXIz.png)
+***
 
 **The Wildflowers Page Card View** - This is the Wildflowers page in Card View.  
 
@@ -41,43 +39,45 @@ The items on this page are sorted by ascending by Common Name when the page is o
 
 Clicking or tapping on any item will open that item in the Wildflower Detail page.
 
-***
+![WildflowersPage_CardView](https://i.imgur.com/ldPXXIz.png)
 
-![WildflowersPage_ListView](https://i.imgur.com/LqoS9yY.png)
+***
 
 **The Wildflowers Page List View** - This is the Wildflowers page in List View.  The text in each card represents, from left to right, the Common Name and Scientific Name of each Wildflower object.
 
 Similar to the Card View, clicking or tapping on any item will open that item in the Wildflower Detail page.
 
-***
+![WildflowersPage_ListView](https://i.imgur.com/LqoS9yY.png)
 
-![WildflowersPage_Sort](https://i.imgur.com/jujHIYZ.png)
+***
 
 **The Wildflowers Page Sort Action Sheet** - The sort action sheet displayed over the wildflowers page.  Four sort types are available and the list is always sorted by Common Name ascending by default.
 
 Selecting any option on the action sheet or tapping outside the action sheet will close it.
 
-***
+![WildflowersPage_Sort](https://i.imgur.com/jujHIYZ.png)
 
-![WildflowersPage_Filter](https://i.imgur.com/2zUrZYV.png)
+***
 
 **The Wildflowers Page Filter Popover** - The filter popover displayed over the wildflowers page.  The text 'orchid' can be seen inside the popover's text box along with the filter button.
 
-Tapping the filter button will filter the items on the wildflowers page according to their Common Name attriute and close the popover.  The popover can also be closed without attempting to apply any filter by simply tapping outside of it.
+Tapping the filter button will filter the items on the wildflowers page according to their Common Name attribute and close the popover.  The popover can also be closed without attempting to apply any filter by simply tapping outside of it.
+
+![WildflowersPage_Filter](https://i.imgur.com/2zUrZYV.png)
 
 ***
-
-![WildflowersPage_Filtered](https://i.imgur.com/Zf2t3hh.png)
 
 **The Wildflowers Page Filtered** - The wildflowers page filtered by the string 'orchid'.  Notice that the filter button has now turned red, indicating that pressing the button now will remove any filter applied.
 
-***
+![WildflowersPage_Filtered](https://i.imgur.com/Zf2t3hh.png)
 
-![WildflowerDetailPage](https://i.imgur.com/c1lhaGS.png)
+***
 
 **The Wildflower Detail Page ** - The wildflowers detail page displaying a wildflower and its details.
 
 Notice that this particular wildflower has three related images and is currently displaying the second of these images, indicated by the blue bar at the top of the image slider.
+
+![WildflowerDetailPage](https://i.imgur.com/c1lhaGS.png)
 
 ***
 
