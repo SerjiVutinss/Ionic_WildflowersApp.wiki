@@ -38,4 +38,4 @@ In this section I will give an overview of each feature which was required to fu
     * Code is heavily commented across the application.
     * I have also tried to adhere to Typescript (and VSCode) commenting standards across the application, e.g. using @param and @return so method purpose will be obvious when the cursor is moved over them any where they are called in the application.
 
-In the next section I will go over the overall application structure and design decisions I made while working on the project - [Go To Application Structure](http://page-link.com)
+In the next section I will go over the overall application structure and design decisions I made while working on the project - [Go To Application Structure](https://github.com/SerjiVutinss/MobileAppProject_10023036/wiki/Application-Structure)
